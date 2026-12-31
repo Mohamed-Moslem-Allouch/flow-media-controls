@@ -1,110 +1,86 @@
-# Flow — Media Controls for Instagram & Facebook
+<div align="center">
 
-<p align="center">
-  <img src="icons/icon-128.png" alt="Flow Logo" width="96" height="96" style="border-radius: 20px;">
+<img src="icons/icon-128.png" alt="Flow Media Controls Extension Logo" width="96" height="96" />
+
+# 🎞️ Flow — Media Controls for Instagram & Facebook (Chrome Extension)
+
+**Precise in-video timeline scrubbers, Instagram Reels playback speed controls, Facebook Stories vertical volume slider, and a floating playback HUD — natively styled for Meta's dark and light themes.**
+
+<p>
+  <a href="https://github.com/Mohamed-Moslem-Allouch/flow-media-controls/releases/latest"><img src="https://img.shields.io/github/v/release/Mohamed-Moslem-Allouch/flow-media-controls?style=for-the-badge&color=6366f1" alt="Latest Release" /></a>
+  <a href="https://github.com/Mohamed-Moslem-Allouch/flow-media-controls/releases"><img src="https://img.shields.io/github/downloads/Mohamed-Moslem-Allouch/flow-media-controls/total?style=for-the-badge&color=3b82f6" alt="Downloads" /></a>
+  <a href="https://developer.chrome.com/docs/extensions/mv3/"><img src="https://img.shields.io/badge/Chrome%20Extension-Manifest%20V3-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Manifest V3" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge" alt="MIT License" /></a>
+  <a href="https://github.com/Mohamed-Moslem-Allouch/flow-media-controls/pulls"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge" alt="PRs Welcome" /></a>
 </p>
 
-<p align="center">
-  <strong>Precise timeline scrubbers, story audio controls, and playback tools for Instagram and Facebook.</strong>
+<p>
+  <a href="https://github.com/Mohamed-Moslem-Allouch/flow-media-controls/releases/latest"><strong>⬇ Download v1.1.0</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#-features">Features</a>
+  &nbsp;·&nbsp;
+  <a href="#-screenshots--demos">Screenshots</a>
+  &nbsp;·&nbsp;
+  <a href="#-installation-chrome--edge--brave">Installation</a>
+  &nbsp;·&nbsp;
+  <a href="#-usage-guide">Usage</a>
+  &nbsp;·&nbsp;
+  <a href="#-faq">FAQ</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Mohamed-Moslem-Allouch/flow-media-controls/releases"><img src="https://img.shields.io/badge/version-1.1.0-6366f1.svg?style=flat-square" alt="Version"></a>
-  <a href="https://developer.chrome.com/docs/extensions/mv3/"><img src="https://img.shields.io/badge/manifest-v3-blue.svg?style=flat-square" alt="Manifest V3"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-emerald.svg?style=flat-square" alt="License"></a>
-  <a href="https://github.com/Mohamed-Moslem-Allouch/flow-media-controls"><img src="https://img.shields.io/badge/built%20with-vibecoding-ff69b4.svg?style=flat-square" alt="Built with vibecoding"></a>
-  <a href="https://github.com/Mohamed-Moslem-Allouch/flow-media-controls/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"></a>
-</p>
-
-<p align="center">
-  <sub>Made with ❤️ and vibecoding by <strong>Mohamed Moslem Allouch</strong></sub>
-</p>
+</div>
 
 ---
 
 ## ⚡ Overview
 
-**Flow** is a modern, lightweight, portfolio-grade browser extension engineered to enhance video playback across **Instagram** (Reels, Stories, Feed) and **Facebook** (Stories, Feed, Watch). 
+**Flow** is a lightweight, zero-bloat **Chrome / Chromium Manifest V3 extension** built in vanilla JavaScript that adds missing native media controls to **Instagram** (Reels, Stories, Feed) and **Facebook** (Stories, Feed, Watch).
 
-Unlike legacy speed controllers, Flow integrates natively into social media interfaces with zero visual clutter, featuring an interactive in-video timeline scrubber, Instagram Reels speed cycling, Facebook Stories vertical sound capsule, and an adaptive theme architecture that matches platform dark and light appearances seamlessly.
+Instead of ugly floating bars that fight Meta's player, Flow injects native-feeling controls directly into the page with an **Anti-Reset Playback Engine** (so Meta never resets your playback speed on buffering or story swaps) and real-time **Auto Light/Dark theme matching**.
 
 ---
 
 ## ✨ Features
 
-- 🎞️ **Interactive In-Video Timeline Scrubber**:
-  - Live progress track injected directly on Instagram Stories, Reels, Feed videos, and Facebook Stories.
-  - Fluid click-to-seek and horizontal drag scrubbing.
-  - Hover and drag time bubble with exact timestamp readouts (`0:14 / 0:45`).
-  - Low-radiance, high-contrast player aesthetics that stay crisp on bright and dark video frames alike.
-- ⚡ **Integrated Reels Speed Control**:
-  - Native-styled button attached directly above the Heart icon in Instagram Reels (`/reels` and `/reel/...`).
-  - Click to cycle speeds (`1.0x`, `1.25x`, `1.5x`, `1.75x`, `2.0x`); scroll mouse wheel to micro-adjust.
-  - **100% Adaptive Appearance**: Dynamically detects Instagram Light ("White") and Dark modes with automatic high-contrast styling (`#18191a`).
-- 🔊 **Facebook Stories Vertical Sound Capsule**:
-  - Exact Instagram-matched vertical volume slider on Facebook Stories.
-  - Hover reveals vertical slider; drag or scroll to adjust volume (0% – 100%).
-  - Click speaker to instantly mute / unmute.
-- 🎛️ **Floating Playback Controller (HUD)**:
-  - Movable, tactile on-screen mini controller with custom drag grip.
-  - Steppers (`−` / `+`), speed badge, and minimize-to-pill toggle.
-  - Automatically remembers screen position across sessions.
-- 🔒 **Meta Anti-Reset Playback Engine**:
-  - Prevents Meta video players from resetting playback speed on buffering, resolution changes, or story transitions.
-  - Automatically maintains pitch correction (`preservesPitch = true`).
-- 🌓 **Comprehensive Design System & Theme Engine**:
-  - 3-way theme selector (**Auto** / **Light** / **Dark**).
-  - Dynamic `MutationObserver` monitors platform theme changes in real time.
+| Feature | Supported Surfaces | Details |
+| :--- | :--- | :--- |
+| 🎞️ **Interactive Timeline Scrubber** | Instagram Reels, Stories, Feed & Facebook Stories | Click-to-seek and horizontal drag scrubbing with live hover timestamp bubble (`0:14 / 0:45`). |
+| ⚡ **Native Reels Speed Button** | Instagram Reels (`/reels`, `/reel/...`) | Injected right above the Heart icon — click to cycle `1.0x → 2.0x` or scroll mouse wheel for `±0.25x` fine tuning. |
+| 🔊 **Vertical Sound Capsule** | Facebook Stories | Instagram-style hover vertical volume slider (`0%–100%`), scroll support, and 1-click mute/unmute. |
+| 🎛️ **Floating Playback HUD** | Instagram & Facebook | Draggable on-screen mini controller with `−`/`+` steppers, speed badge, minimize-to-pill, and persistent coordinates. |
+| 🔒 **Meta Anti-Reset Engine** | All Meta HTML5 `<video>` players | Locks custom speed across buffering, quality shifts, and story transitions with pitch preservation (`preservesPitch = true`). |
+| 🌓 **Adaptive Theme System** | Auto / Light / Dark | `MutationObserver` tracks Instagram & Facebook theme toggles in real time for crisp contrast. |
 
 ---
 
 ## 📸 Screenshots & Demos
 
-| Extension Dashboard | In-Video Scrubber | Reels Speed Control |
+| Extension Dashboard | In-Video Timeline Scrubbers | Instagram Reels Speed Control |
 | :---: | :---: | :---: |
-| <img src="icons/screenshots-and-demos/dashboard_preview.png" width="200" alt="Dashboard Preview"> | <img src="icons/screenshots-and-demos/scrubber_instagram.png" width="200" alt="Instagram Scrubber Preview"> <img src="icons/screenshots-and-demos/scrubber_facebook_story.png" width="200" alt="Facebook Story Scrubber Preview"> | <img src="icons/screenshots-and-demos/reels_speed_control.png" width="200" alt="Reels Speed Preview"> |
-| *Segmented Controls & Themes* | *Interactive Timeline & Scrub* | *Adaptive Action Column Button* |
+| <img src="icons/screenshots-and-demos/dashboard_preview.png" width="210" alt="Flow Extension Dashboard Preview"> | <img src="icons/screenshots-and-demos/scrubber_instagram.png" width="200" alt="Instagram Timeline Scrubber"> <img src="icons/screenshots-and-demos/scrubber_facebook_story.png" width="200" alt="Facebook Story Scrubber"> | <img src="icons/screenshots-and-demos/reels_speed_control.png" width="210" alt="Instagram Reels Speed Control"> |
+| *Segmented controls & Auto/Light/Dark themes* | *Hover-to-seek scrub bar on IG & FB* | *Adaptive action-column speed button* |
 
 ---
 
-## 🚀 Installation
+## 🚀 Installation (Chrome / Edge / Brave)
 
-### Load Unpacked into Google Chrome / Chromium Browsers
-
-1. Clone or download this repository:
+1. Download the [**Latest Release (`v1.1.0`)**](https://github.com/Mohamed-Moslem-Allouch/flow-media-controls/releases/latest) or clone this repository:
    ```bash
    git clone https://github.com/Mohamed-Moslem-Allouch/flow-media-controls.git
    ```
-2. Open Google Chrome and enter the extensions management URL:
-   ```text
-   chrome://extensions
-   ```
-3. Enable **Developer mode** via the toggle switch in the top-right corner.
-4. Click the **Load unpacked** button in the top-left toolbar.
-5. Select the repository root folder (`flow-media-controls/` where `manifest.json` is located).
-6. Open [Instagram](https://www.instagram.com) or [Facebook](https://www.facebook.com) to enjoy enhanced playback controls!
+2. Open your Chromium browser and navigate to **`chrome://extensions`** (or `edge://extensions` / `brave://extensions`).
+3. Enable **Developer mode** in the top-right corner.
+4. Click **Load unpacked** and select the folder containing `manifest.json`.
+5. Open [Instagram](https://www.instagram.com) or [Facebook](https://www.facebook.com) — Flow activates automatically!
 
 ---
 
 ## 💡 Usage Guide
 
-### Instagram Reels (`/reels` and `/reel/...`)
-- **Speed Control**: Look directly above the Heart (Like) button in the vertical action bar on the right.
-  - Click the speed button to cycle between presets (`1.0x` → `1.25x` → `1.5x` → `1.75x` → `2.0x`).
-  - Scroll your mouse wheel over the button for fine-grained speed adjustment (±0.25x).
-- **Timeline Scrubber**: Hover over the bottom edge of any Reel video to reveal the scrub bar. Click or drag to seek to any point in the video.
-
-### Instagram Stories (`/stories/*`)
-- Hover over the story video to reveal the timeline scrubber and live duration badge.
-
-### Facebook Stories
-- Locate the circular sound capsule in the lower timeline row beside the timestamp.
-- Hover over the speaker to expand the vertical volume slider; drag up or down to set audio levels.
-- Click the speaker icon to toggle instant mute.
-
-### Extension Popup
-- Click the Flow icon in your browser toolbar to switch between **Instagram**, **Facebook**, and **Preferences** panels.
-- Toggle features on or off individually according to your viewing preference.
+- **Instagram Reels (`/reels`, `/reel/...`):** Click the speed badge above the Like (Heart) button to cycle `1.0x / 1.25x / 1.5x / 1.75x / 2.0x`, or scroll your mouse wheel over it for `±0.25x` increments. Hover the bottom edge to scrub.
+- **Instagram Stories (`/stories/*`):** Hover any story video to reveal the seek bar and exact elapsed/total timestamp.
+- **Facebook Stories:** Hover the speaker capsule beside the timestamp to expand the vertical volume slider; click to mute/unmute.
+- **Toolbar Popup:** Click the Flow icon in Chrome's toolbar to toggle features independently for Instagram, Facebook, and theme preferences.
 
 ---
 
@@ -112,66 +88,55 @@ Unlike legacy speed controllers, Flow integrates natively into social media inte
 
 ```text
 flow-media-controls/
-├── .editorconfig              # Consistent indentation and whitespace rules
-├── .gitignore                 # Standard repository ignore definitions
-├── CHANGELOG.md               # Version history and release notes
-├── CONTRIBUTING.md            # Guidelines for issues and pull requests
-├── LICENSE                    # MIT open-source license
-├── README.md                  # Project documentation & overview
-├── package.json               # Package metadata and lint scripts
 ├── manifest.json              # Chrome Manifest V3 configuration
 ├── background/
-│   └── service-worker.js      # Background worker & storage initialization
+│   └── service-worker.js      # Background service worker & storage defaults
 ├── content/
-│   ├── core-speed-engine.js   # Anti-reset engine & adaptive theme detector
-│   ├── facebook-features.js   # Facebook Stories vertical volume controller
-│   ├── in-video-scrubber.js   # Timeline scrubber & drag-seek coordinator
-│   ├── instagram-features.js  # Instagram Reels speed button & story modules
-│   ├── movable-widget.js      # Floating on-screen HUD controller
-│   ├── overlay.css            # Stylesheet & adaptive light/dark tokens
-│   └── page-bridge.js         # Main execution context bridge
-├── icons/
-│   ├── icon-16.png            # 16×16 toolbar icon
-│   ├── icon-48.png            # 48×48 extension details icon
-│   └── icon-128.png           # 128×128 Chrome Web Store artwork
+│   ├── core-speed-engine.js   # Anti-reset playback engine & live theme observer
+│   ├── in-video-scrubber.js   # Interactive timeline scrubber & drag-seek handler
+│   ├── instagram-features.js  # Reels speed control & Instagram Stories hooks
+│   ├── facebook-features.js   # Facebook Stories vertical volume capsule
+│   ├── movable-widget.js      # Draggable floating HUD controller
+│   ├── page-bridge.js         # Main-world page execution bridge
+│   └── overlay.css            # Adaptive Light/Dark design tokens
 ├── popup/
-│   ├── popup.html             # Popup dashboard architecture
-│   ├── popup.css              # Modern design system & tokenized styles
-│   └── popup.js               # Extension settings and state persistence
-└── docs/
-    └── ARCHITECTURE.md        # Technical architecture & design audit notes
+│   └── popup.{html,css,js}    # Extension settings dashboard
+├── icons/                     # 16/48/128px icons & demo screenshots
+└── docs/ARCHITECTURE.md       # Technical architecture notes
 ```
 
 ---
 
 ## 🛠️ Development & Testing
 
-Run the syntax and code integrity check:
 ```bash
 npm run lint
 ```
-
-When making changes to content scripts or stylesheets, reload the extension at `chrome://extensions` and refresh the target social media tab (`F5`).
-
----
-
-## 🤝 Contributing
-
-Contributions, bug reports, and feature suggestions are welcome! Please check out [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on branch naming, code style, and submitting pull requests.
+After editing scripts or CSS, click **Reload** on `chrome://extensions` and refresh your Instagram/Facebook tab (`F5`).
 
 ---
 
-## 📄 License
+## ❓ FAQ
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+<details>
+<summary><strong>Does Flow work on Edge, Brave, Opera, and Arc?</strong></summary>
 
-Copyright © 2025 **Mohamed Moslem Allouch**.
+Yes — Flow uses standard **Chrome Manifest V3** and works on any Chromium-based desktop browser.
+
+</details>
+
+<details>
+<summary><strong>Does Flow collect any user data or require login credentials?</strong></summary>
+
+No. Flow runs 100% locally in your browser with zero external analytics, tracking, or servers.
+
+</details>
 
 ---
 
-## 👤 Author
+## 🤝 Contributing & License
 
-**Mohamed Moslem Allouch**
-- GitHub: [@Mohamed-Moslem-Allouch](https://github.com/Mohamed-Moslem-Allouch)
-- Project: [Flow — Media Controls](https://github.com/Mohamed-Moslem-Allouch/flow-media-controls)
----
+Contributions and PRs are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
+
+- **Author:** [**Mohamed Moslem Allouch**](https://github.com/Mohamed-Moslem-Allouch)
+- **License:** [MIT License](LICENSE)
